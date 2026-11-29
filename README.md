@@ -4,7 +4,7 @@
 
 ## Overview
 
-This project investigates consumer emotional and cognitive responses to comfort foods and beverages using 14-channel electroencephalography (EEG) recorded with the Emotiv EPOC X headset alongside self-reported sensory ratings. It provides an automated preprocessing, spectral/time-frequency feature extraction and cohort visualisation workflow implemented in [complete_process.ipynb](complete_process.ipynb).
+This project investigates consumer emotional and cognitive responses to comfort foods and beverages using 14-channel electroencephalography (EEG) recorded with the Emotiv EPOC X headset alongside self-reported sensory ratings. It provides an automated preprocessing, spectral/time-frequency feature extraction and cohort visualisation workflow implemented in [complete_process.ipynb](complete_process.ipynb). All statistical verification is performed in [statistical_analysis.ipynb](statistical_analysis.ipynb).
 
 ---
 
@@ -59,6 +59,7 @@ Split recordings caused by Bluetooth headset disconnections are automatically di
 2. Open [complete_process.ipynb](complete_process.ipynb).
 3. **Step-by-step walkthrough:** Run the cells from the top to trace each processing stage inline on the reference trial.
 4. **Full cohort analysis & visualisations:** Run the `Run Full Dataset Pipeline & Inspect Cohort Summary` cell followed by the four `Group-Averaged Cohort Visualisations` cells to process all 8 participants and export cohort CSV tables and summary plots.
+* Similar to [complete_process.ipynb](complete_process.ipynb), run the cells in [statistical_analysis.ipynb](statistical_analysis.ipynb) to perform statistical verification of the results.
 
 ---
 
